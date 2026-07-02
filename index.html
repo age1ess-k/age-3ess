@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="王梦超 age&lt;3ess，AIGC导演、导演助理、编剧、创作者个人作品集与求职网站。"
+    />
+    <title>王梦超 age&lt;3ess｜AIGC Director</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="atmosphere" aria-hidden="true">
+      <div class="atmosphere-glow"></div>
+      <div class="atmosphere-haze"></div>
+      <div class="atmosphere-grid"></div>
+      <div class="film-grain"></div>
+      <div class="scanlines"></div>
+      <div class="red-smoke smoke-a parallax" data-speed="-0.018"></div>
+      <div class="red-smoke smoke-b parallax" data-speed="0.014"></div>
+      <div class="cold-light parallax" data-speed="0.01"></div>
+      <canvas id="particleField"></canvas>
+      <div class="atmosphere-vignette"></div>
+    </div>
+
+    <header class="topbar" id="topbar">
+      <a class="brand" href="#hero" aria-label="返回首页">
+        <img class="brand-logo" src="assets/age3ess-logo-transparent.png" alt="age<3ess" />
+      </a>
+      <button class="menu-toggle" type="button" aria-label="打开导航菜单" aria-expanded="false">
+        <span></span>
+        <span></span>
+      </button>
+      <nav class="nav-links" aria-label="主导航">
+        <a href="#hero">首页</a>
+        <a href="#about">关于我</a>
+        <a href="#projects">作品</a>
+        <a href="#skills">能力</a>
+        <a href="#experience">经历</a>
+        <a href="#contact">联系</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero scene" id="hero" aria-labelledby="hero-title">
+        <div class="poster-words parallax" data-speed="-0.008" aria-hidden="true">
+          <span>AIGC</span>
+          <span>CINEMA</span>
+          <span>DIRECTOR</span>
+        </div>
+
+        <div class="hero-copyblock">
+          <h1 class="hero-title" id="hero-title">
+            <span class="hero-signature-lockup">
+              <img
+                class="signature-watermark"
+                src="assets/age3ess-signature-transparent.png"
+                alt=""
+                aria-hidden="true"
+              />
+              <img class="hero-title-image reveal-line" src="assets/wangmengchao-signature.png" alt="王梦超" />
+            </span>
+          </h1>
+          <div class="formal-id reveal-line">
+            <span><strong>AIGC</strong>导演 <em>|</em> 导演助理 <em>|</em> 编剧 <em>|</em> 创作者</span>
+          </div>
+          <p class="hero-desc reveal-line">
+            让<span>想象</span>先<span>敲门</span>，再让<span>影像</span>开场。
+          </p>
+          <div class="hero-actions reveal-line">
+            <a class="button button-primary" href="#projects">查看作品集</a>
+            <a class="button button-ghost" href="#contact">联系我</a>
+          </div>
+        </div>
+
+        <div class="visual-object parallax" data-speed="0.026" aria-hidden="true">
+          <div class="glass-lens">
+            <span class="lens-core"></span>
+            <span class="lens-reflection"></span>
+          </div>
+          <div class="liquid-ring ring-one"></div>
+          <div class="liquid-ring ring-two"></div>
+          <div class="glass-screen screen-one">PROMPT TO FRAME</div>
+          <div class="glass-screen screen-two">FRAME TO FILM</div>
+          <div class="film-ribbon"></div>
+        </div>
+
+      </section>
+
+      <section class="scene about" id="about" aria-labelledby="about-title">
+        <div class="statement-layout">
+          <aside class="about-profile reveal">
+            <span class="hand-note profile-note">profile note</span>
+            <h2 class="section-title" id="about-title">关于我</h2>
+            <div class="profile-identity">
+              <p class="profile-name">王梦超</p>
+              <p class="profile-brand">age&lt;3ess</p>
+              <p class="profile-role">AIGC导演 / 导演助理 / 编剧 / 创作者</p>
+              <p class="profile-meta">2026届本科生</p>
+            </div>
+            <div class="scribble-tags" aria-hidden="true">
+              <span>ENTP</span>
+              <span>idea-driven</span>
+            </div>
+          </aside>
+
+          <div class="director-statement reveal">
+            <article class="about-question">
+              <h3><span>?</span> 我是谁</h3>
+              <p>
+                我是一名 2026 届本科生，正在向 <strong>AIGC 影像创作</strong> 与 <strong>AI 短剧导演</strong> 方向发展。
+                对我来说，AI 不只是生成工具，更像是一种新的影像语言。它能把想法、情绪和故事快速转化成可观看的画面。
+              </p>
+            </article>
+            <article class="about-question">
+              <h3><span>?</span> 我有什么</h3>
+              <p>
+                我的专业背景是 <strong>机械电子工程（中德合办）</strong>。理工科训练让我更习惯用 <strong>系统化方式</strong> 拆解问题，也让我在学习新工具、整理流程和推进项目时更有结构感。
+                同时，德企项目管理实习和学生组织统筹经历，让我能够适应任务拆分、进度推进、资料整理、跨团队沟通和多轮修改。
+              </p>
+            </article>
+            <article class="about-question">
+              <h3><span>?</span> 我想成为谁</h3>
+              <p>
+                目前我重点实践 AIGC 出图、AI 视频生成、短剧剧本、分镜设计、视频剪辑和广告创意表达。
+                我想成为的不只是“会使用 AI 工具的人”，而是能够理解故事、镜头、节奏、视觉风格和项目执行的 <strong>AIGC 导演型创作者</strong>。
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="scene prompt-flow" id="prompt-flow" aria-labelledby="prompt-flow-title">
+        <h2 class="section-title reveal" id="prompt-flow-title">我的 AIGC 创作路径</h2>
+        <div class="flow-orbit reveal" aria-label="Prompt to Film 创作流程">
+          <ol>
+            <li><span>01</span><b>Script</b><em>故事与人物关系</em></li>
+            <li><span>02</span><b>Prompt</b><em>提示词与风格拆解</em></li>
+            <li><span>03</span><b>Frame</b><em>分镜关键帧</em></li>
+            <li><span>04</span><b>Motion</b><em>镜头动态化</em></li>
+            <li><span>05</span><b>Film</b><em>剪辑与成片表达</em></li>
+          </ol>
+        </div>
+        <div class="flow-applications reveal" aria-label="应用方向">
+          <span>应用方向：</span>
+          <ul>
+            <li>AIGC短剧创作</li>
+            <li>AI动画短剧</li>
+            <li>剧情广告</li>
+            <li>TVC广告</li>
+            <li>AI影像生成</li>
+            <li>分镜设计</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="scene works" id="projects" aria-labelledby="projects-title">
+        <h2 class="section-title reveal" id="projects-title">作品集</h2>
+        <div class="gallery-wall">
+          <article
+            class="work-card work-feature reveal"
+            tabindex="0"
+            data-title="AI真人现代剧短片《[作品名称]》"
+            data-role="编剧、分镜设计、AIGC出图、AI视频生成、剪辑包装"
+            data-tools="AIGC出图、AI视频生成、剪辑包装工具待补充"
+            data-desc="该项目围绕都市青年在现实压力、人际关系和自我选择中的情绪变化展开，重点训练AI真人角色塑造、现代城市空间、电影感光影和连续叙事镜头。项目亮点：建立了从剧本、分镜、AI出图、AI视频生成到剪辑包装的完整创作流程。"
+            data-tags="AI真人短片, 现代剧情, 都市情绪, 电影感光影, 连续叙事"
+          >
+            <div class="work-cover cover-a"></div>
+            <div class="work-info">
+              <span class="work-role">Project 01 / AI真人短片 / 现代剧情 / 作品集项目</span>
+              <h3>AI真人现代剧短片《[作品名称]》</h3>
+              <p>训练 AI 真人角色塑造、现代城市空间、电影感光影和连续叙事镜头。</p>
+              <div class="work-tags"><span>都市情绪</span><span>真人质感</span><span>电影感光影</span><span>连续叙事</span></div>
+            </div>
+            <button class="play-dot" type="button" tabindex="-1">View Project</button>
+          </article>
+
+          <article
+            class="work-card reveal"
+            tabindex="0"
+            data-title="AI动画短剧《[作品名称]》"
+            data-role="世界观设定、角色设定、分镜创作、AI视觉生成"
+            data-tools="AI视觉生成、角色设定、分镜工具待补充"
+            data-desc="该项目尝试用AI技术完成一支风格化动画短剧，重点探索角色IP、世界观设定和系列化短剧开发。项目亮点：具备AI动画短剧从设定开发到视频落地的基础制作经验。"
+            data-tags="AI动画短剧, 系列化内容, 风格化视觉, 角色IP"
+          >
+            <div class="work-cover cover-b"></div>
+            <div class="work-info">
+              <span class="work-role">Project 02 / AI动画短剧 / 系列化内容</span>
+              <h3>AI动画短剧《[作品名称]》</h3>
+              <p>探索角色IP、世界观设定和系列化短剧开发。</p>
+              <div class="work-tags"><span>动画短剧</span><span>角色IP</span><span>系列化</span></div>
+            </div>
+            <button class="play-dot" type="button" tabindex="-1">View Project</button>
+          </article>
+
+          <article
+            class="work-card reveal"
+            tabindex="0"
+            data-title="TVC视频广告《[作品名称]》"
+            data-role="广告创意、分镜设计、AI视觉生成、视频包装"
+            data-tools="AI视觉生成、剪辑、视频包装工具待补充"
+            data-desc="该项目围绕品牌调性、产品卖点和用户情绪价值进行创意表达，目标是将商业信息转化为具有视觉冲击力和传播记忆点的视频内容。项目亮点：训练了AIGC技术在商业广告中的表达方式，兼顾画面质感、品牌调性和信息传达效率。"
+            data-tags="TVC广告, 品牌视频, AI广告样片, 商业质感"
+          >
+            <div class="work-cover cover-c"></div>
+            <div class="work-info">
+              <span class="work-role">Project 03 / TVC广告 / 品牌视频 / AI广告样片</span>
+              <h3>TVC视频广告《[作品名称]》</h3>
+              <p>将商业信息转化为具有视觉冲击力和传播记忆点的视频内容。</p>
+              <div class="work-tags"><span>品牌调性</span><span>产品卖点</span><span>商业质感</span></div>
+            </div>
+            <button class="play-dot" type="button" tabindex="-1">View Project</button>
+          </article>
+
+          <article
+            class="work-card reveal"
+            tabindex="0"
+            data-title="创意剧情广告《[作品名称]》"
+            data-role="编剧、分镜、AI视频设计、剪辑制作"
+            data-tools="AI视频设计、剪辑制作、广告包装工具待补充"
+            data-desc="该项目通过人物关系、情绪铺垫和剧情反转自然植入品牌或产品信息，减少传统硬广感，增强观看代入感。项目亮点：能够将广告信息融入故事叙事，适合展示“AIGC视频 + 剧情创意 + 商业表达”的综合能力。"
+            data-tags="剧情广告, 短视频广告, 内容营销, 剧情反转"
+          >
+            <div class="work-cover cover-d"></div>
+            <div class="work-info">
+              <span class="work-role">Project 04 / 剧情广告 / 短视频广告 / 内容营销</span>
+              <h3>创意剧情广告《[作品名称]》</h3>
+              <p>通过人物关系、情绪铺垫和剧情反转自然植入品牌或产品信息。</p>
+              <div class="work-tags"><span>剧情反转</span><span>情绪铺垫</span><span>品牌植入</span></div>
+            </div>
+            <button class="play-dot" type="button" tabindex="-1">View Project</button>
+          </article>
+        </div>
+      </section>
+
+      <section class="scene skills" id="skills" aria-labelledby="skills-title">
+        <div class="section-heading reveal">
+          <h2 class="section-title" id="skills-title">核心能力</h2>
+        </div>
+        <div class="skill-matrix">
+          <article class="skill-group reveal">
+            <div class="skill-head">
+              <span class="skill-index">01</span>
+              <span class="skill-status"><i></i>STATUS: ACTIVE</span>
+            </div>
+            <h3>AIGC创作</h3>
+            <small>NODE-01 / SYS-A / CONTROL</small>
+            <p>AIGC出图 / AI视频生成 / 图生视频 / 文生视频 / 角色设定 / 场景生成 / 分镜关键帧 / 提示词编写 / 风格统一 / 角色一致性优化</p>
+          </article>
+          <article class="skill-group reveal">
+            <div class="skill-head">
+              <span class="skill-index">02</span>
+              <span class="skill-status"><i></i>STATUS: ACTIVE</span>
+            </div>
+            <h3>编剧与分镜</h3>
+            <small>NODE-02 / STORY-LINE / CONTROL</small>
+            <p>故事梗概 / 人物设定 / 核心冲突 / 广告脚本 / 短剧分镜 / 镜头描述 / 景别设计 / 运镜设计 / 对白设计 / 音效设计</p>
+          </article>
+          <article class="skill-group reveal">
+            <div class="skill-head">
+              <span class="skill-index">03</span>
+              <span class="skill-status"><i></i>STATUS: ACTIVE</span>
+            </div>
+            <h3>视觉与视频</h3>
+            <small>NODE-03 / IMAGE-OUTPUT / ONLINE</small>
+            <p>Photoshop / 视频封面 / 海报设计 / 视觉包装 / 剪辑节奏 / 字幕包装 / 音乐音效 / 电影感画面 / 商业广告质感</p>
+          </article>
+          <article class="skill-group reveal">
+            <div class="skill-head">
+              <span class="skill-index">04</span>
+              <span class="skill-status"><i></i>STATUS: ACTIVE</span>
+            </div>
+            <h3>项目协作</h3>
+            <small>NODE-04 / WORKFLOW / ONLINE</small>
+            <p>流程拆解 / 进度跟进 / 会议纪要 / 资料整理 / 素材管理 / 反馈记录 / 版本迭代 / 跨团队沟通</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="scene tools" id="tools" aria-labelledby="tools-title">
+        <h2 class="section-title reveal" id="tools-title">工具软件</h2>
+        <div class="tool-rows reveal">
+          <p><strong>AIGC与影像：</strong>LibTV｜Midjourney｜Stable Diffusion｜即梦｜可灵｜Runway｜Pika｜PixVerse</p>
+          <p><strong>设计与剪辑：</strong>Photoshop｜剪映｜Premiere Pro｜CapCut｜Canva｜Figma基础</p>
+          <p><strong>剧本与协作：</strong>ChatGPT｜DeepSeek｜飞书｜腾讯文档｜Notion｜Microsoft Office</p>
+          <p><strong>项目管理：</strong>Visio｜Microsoft Project</p>
+        </div>
+      </section>
+
+      <section class="scene experience" id="experience" aria-labelledby="experience-title">
+        <h2 class="section-title reveal" id="experience-title">实习经历</h2>
+        <div class="film-timeline reveal">
+          <article>
+            <span class="timecode">2023.02 – 2024.06</span>
+            <div>
+              <h3>凯撒斯劳滕学院学生会</h3>
+              <p>文体部部长｜上海</p>
+              <small>负责学院文体活动策划、团队管理和现场执行，曾统筹迎新晚会、飞盘趣味运动会、校运动会乒乓球赛事等活动。管理6人团队，负责招新、培训、任务分配和成果把关；对接校级部门，完成赛事组织、队员选拔和赛程安排。</small>
+              <em>可迁移能力：活动统筹｜团队协作｜现场执行｜沟通协调｜导演助理型组织能力</em>
+            </div>
+          </article>
+          <article>
+            <span class="timecode">2025.11 – 2025.12</span>
+            <div>
+              <h3>施德兰干燥技术（上海）有限公司</h3>
+              <p>德企｜项目管理实习生｜上海</p>
+              <small>参与项目流程整理、进度管理、会议纪要和跨团队沟通工作。使用 Visio 绘制项目流程图，使用 Microsoft Project 进行项目进度管理，参与项目会议并整理后续事项，通过 Teams 协同客户与德国同事沟通项目问题。</small>
+              <em>可迁移能力：流程拆解｜进度管理｜信息整理｜跨团队沟通｜项目推进｜反馈记录</em>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="scene languages" id="languages" aria-labelledby="languages-title">
+        <h2 class="section-title reveal" id="languages-title">语言能力</h2>
+        <div class="language-strip reveal">
+          <span><b>中文</b>母语表达｜普通话二级乙等｜交流通畅，可用于剧本写作、分镜文案、项目沟通与内容创作</span>
+          <span><b>德语</b>UNIcert B2｜对应 CEFR 欧标 B2，具备德语资料阅读与基础沟通能力</span>
+          <span><b>英语</b>CET-4｜可阅读英文AI工具资料、提示词参考与基础项目文档</span>
+        </div>
+      </section>
+
+      <section class="scene traits" id="traits" aria-labelledby="traits-title">
+        <h2 class="section-title reveal" id="traits-title">创作特质</h2>
+        <div class="trait-cloud">
+          <button class="trait-chip left-node reveal" type="button"><b>导演型思维</b><span>关注的不只是 AI 工具和画面生成<br>更是故事与镜头。</span></button>
+          <button class="trait-chip right-node reveal" type="button"><b>学习速度快</b><span>能够快速上手新 AI 工具并投入项目<br>形成创作流程。</span></button>
+          <button class="trait-chip left-node reveal" type="button"><b>逻辑与创意结合</b><span>理工科背景让我擅长拆解复杂任务<br>转化为分镜与提示词。</span></button>
+          <button class="trait-chip right-node reveal" type="button"><b>项目推进意识强</b><span>有项目管理和学生组织统筹经历<br>推进反馈与落地。</span></button>
+        </div>
+      </section>
+
+      <section class="scene contact" id="contact" aria-labelledby="contact-title">
+        <div class="contact-stage reveal">
+          <div class="contact-heading">
+            <span class="hand-note contact-note">open channel</span>
+            <h2 class="section-title" id="contact-title">联系我</h2>
+            <p class="contact-subtitle">让想象落地为影像。</p>
+            <p class="contact-tagline">Open for stories, frames, and impossible ideas.</p>
+            <div class="contact-actions">
+              <a class="button button-primary" href="mailto:1711800578@qq.com">发送邮件</a>
+              <a class="button button-ghost" href="#projects">查看作品集</a>
+            </div>
+          </div>
+
+          <div class="contact-fields">
+            <div class="contact-item contact-name">
+              <span class="contact-label">姓名 / ID</span>
+              <strong>王梦超 <i></i><b>age&lt;3ess</b></strong>
+            </div>
+            <span class="contact-divider" aria-hidden="true"></span>
+            <div class="contact-item">
+              <span class="contact-label">方向</span>
+              <strong>AIGC导演 / 导演助理 / 编剧 / 创作者</strong>
+            </div>
+            <span class="contact-divider" aria-hidden="true"></span>
+            <div class="contact-item">
+              <span class="contact-label">城市</span>
+              <strong>上海</strong>
+            </div>
+            <div class="contact-item">
+              <span class="contact-label">电话</span>
+              <strong><a href="tel:18017149469">180-1714-9469</a></strong>
+            </div>
+            <span class="contact-divider" aria-hidden="true"></span>
+            <div class="contact-item">
+              <span class="contact-label">邮箱</span>
+              <strong><a href="mailto:1711800578@qq.com">1711800578@qq.com</a></strong>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div class="modal" id="workModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <div class="modal-backdrop" data-close-modal></div>
+      <article class="modal-panel">
+        <button class="modal-close" type="button" data-close-modal aria-label="关闭作品详情">×</button>
+        <div class="video-placeholder">
+          <button class="video-play" type="button">点击后播放 / 视频链接待补充</button>
+        </div>
+        <div class="modal-copy">
+          <p class="section-index">Selected Project</p>
+          <h2 id="modalTitle">项目标题</h2>
+          <p id="modalDesc">项目介绍待补充。</p>
+          <dl>
+            <div><dt>我的负责</dt><dd id="modalRole"></dd></div>
+            <div><dt>使用工具</dt><dd id="modalTools"></dd></div>
+            <div><dt>关键词</dt><dd id="modalTags"></dd></div>
+          </dl>
+        </div>
+      </article>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
